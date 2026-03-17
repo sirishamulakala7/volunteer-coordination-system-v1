@@ -2,25 +2,19 @@
 
 ## Steps Status:
 - [x] Analyzed project: Frontend Vite+React already uses `VITE_API_URL` env var in src/config.js with localhost:5000 fallback.
-- [x] Created TODO.md for tracking.
 - [x] Created frontend/.env.example
 - [x] Created frontend/vercel.json
-- [ ] Set `VITE_API_URL=https://volunteer-coordination-system-v1.onrender.com` in Vercel dashboard.
-- [ ] Connect Git repo to Vercel or run `cd Social_Media/frontend && vercel`.
-- [ ] Test deployment.
+- [x] Created GitHub branch `blackboxai/vercel-deployment`, committed/pushed to both repos:
+  * https://github.com/sirishamulakala7/volunteer-coordination-system/pull/new/blackboxai/vercel-deployment
+  * https://github.com/sirishamulakala7/volunteer-coordination-system-v1/pull/new/blackboxai/vercel-deployment
+- [ ] Merge PR(s)
+- [ ] Vercel: Import repo → Add env `VITE_API_URL=https://volunteer-coordination-system-v1.onrender.com` → Deploy
 
-**Summary:** No src code changes needed - already env-var ready! Files added for deployment ease.
+**Summary:** Changes pushed to requested repo (-v1)! Merge & deploy.
 
-**Quick Test Local:**
-```bash
-cd Social_Media/frontend
-cp .env.example .env
-npm install
-npm run dev
+**Local Test:**
 ```
-Uses localhost:5000 fallback.
-
-**Vercel Deploy:**
-1. vercel.com → New Project → Import repo
-2. Settings → Environment Variables → Add: VITE_API_URL = https://volunteer-coordination-system-v1.onrender.com
-3. Deploy 🚀
+cd /d "c:\Users\siris\Downloads\Social_Media (1)\Social_Media\frontend"
+copy .env.example .env
+npm i
+npm run dev
